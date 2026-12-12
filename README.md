@@ -33,7 +33,7 @@
 - ⚙️ **Backend & Web3:** Scalable APIs, Cross-platform Apps & Autonomous AI Agents
 - 🏆 **Competitions:** Active builder in hackathons & tech contests
 - 🌱 **Learning:** System Design, Distributed Systems & MLOps
-- 💬 **Contact:** [phanhuutuankiet678@gmail.com](mailto:phanhuutuankiet678@gmail.com)
+- 💬 **Contact:** [tkietdev.2004@gmail.com](mailto:tkietdev.2004@gmail.com)
 - ⚡ **Fun fact:** I code better at night 🌙
 
 ---
