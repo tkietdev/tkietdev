@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="100%" height="100%" role="img" aria-label="Engineering and AI Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b18" />
+      <stop offset="50%" stop-color="#09152b" />
+      <stop offset="100%" stop-color="#061224" />
+    </linearGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="55%" r="30%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="nodeGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="archGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#132647" stroke-width="1" opacity="0.55" />
+    </pattern>
+
+    <clipPath id="archClip">
+      <rect x="2" y="2" width="1196" height="616" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#archClip)">
+    <rect width="1200" height="620" fill="url(#archBg)" />
+    <rect width="1200" height="620" fill="url(#archGrid)" />
+    <rect width="1200" height="620" fill="url(#coreGlow)" />
+
+    <!-- Border & Corner Brackets -->
+    <rect x="2" y="2" width="1196" height="616" rx="14" fill="none" stroke="#163b66" stroke-width="1.5" />
+    <g stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round">
+      <path d="M 2 28 L 2 14 Q 2 2 14 2 L 28 2" />
+      <path d="M 1172 2 L 1186 2 Q 1198 2 1198 14 L 1198 28" />
+      <path d="M 2 592 L 2 606 Q 2 618 14 618 L 28 618" />
+      <path d="M 1172 618 L 1186 618 Q 1198 618 1198 606 L 1198 592" />
+    </g>
+
+    <!-- Header -->
+    <text x="600" y="54" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="900" letter-spacing="2.5">
+      ENGINEERING &amp; AI ARCHITECTURE
+    </text>
+    <text x="600" y="82" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2">
+      DEEP LEARNING  /  GRAPH RAG  /  BACKEND SYSTEMS  /  WEB3 AGENTS
+    </text>
+
+    <!-- Divider with Center Pulsing Diamond -->
+    <line x1="180" y1="100" x2="1020" y2="100" stroke="#0e4a7a" stroke-width="1.2" />
+    <polygon points="600,94 606,100 600,106 594,100" fill="#38bdf8" filter="url(#nodeGlow)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite" />
+    </polygon>
+
+    <!-- NEURAL CORE Pill -->
+    <g transform="translate(515, 122)">
+      <rect width="170" height="30" rx="15" fill="#081a36" stroke="#0ea5e9" stroke-width="1.5">
+        <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" />
+      </rect>
+      <text x="85" y="19.5" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.8">NEURAL CORE</text>
+    </g>
+
+    <!-- Animated Flowing Dashed Connections from Side Cards to Neural Core -->
+    <g stroke="#228be6" stroke-width="1.6" stroke-dasharray="5 5" fill="none">
+      <!-- Left -> Center (flow right) -->
+      <path d="M 332 204 C 395 204, 420 278, 494 278">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.2s" repeatCount="indefinite" />
+      </path>
+      <path d="M 332 344 L 460 344">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.2s" repeatCount="indefinite" />
+      </path>
+      <path d="M 332 484 C 395 484, 420 400, 494 400">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.2s" repeatCount="indefinite" />
+      </path>
+      <!-- Center -> Right (flow right) -->
+      <path d="M 706 278 C 780 278, 805 204, 868 204">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.2s" repeatCount="indefinite" />
+      </path>
+      <path d="M 740 344 L 868 344">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.2s" repeatCount="indefinite" />
+      </path>
+      <path d="M 706 400 C 780 400, 805 484, 868 484">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.2s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <!-- Center Neural Network -->
+    <g>
+      <!-- Rotating Outer Dashed Circle -->
+      <circle cx="600" cy="340" r="144" fill="#07142b" fill-opacity="0.55" stroke="#164e7a" stroke-width="1.5" stroke-dasharray="5 7">
+        <animateTransform attributeName="transform" type="rotate" from="0 600 340" to="360 600 340" dur="36s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Network Edges -->
+      <g stroke="#0ea5e9" stroke-width="1" stroke-opacity="0.34">
+        <line x1="508" y1="282" x2="566" y2="256" />
+        <line x1="508" y1="282" x2="566" y2="312" />
+        <line x1="508" y1="282" x2="566" y2="368" />
+        <line x1="508" y1="282" x2="566" y2="424" />
+        <line x1="508" y1="340" x2="566" y2="256" />
+        <line x1="508" y1="340" x2="566" y2="312" />
+        <line x1="508" y1="340" x2="566" y2="368" />
+        <line x1="508" y1="340" x2="566" y2="424" />
+        <line x1="508" y1="398" x2="566" y2="256" />
+        <line x1="508" y1="398" x2="566" y2="312" />
+        <line x1="508" y1="398" x2="566" y2="368" />
+        <line x1="508" y1="398" x2="566" y2="424" />
+
+        <line x1="566" y1="256" x2="634" y2="256" />
+        <line x1="566" y1="256" x2="634" y2="312" />
+        <line x1="566" y1="256" x2="634" y2="368" />
+        <line x1="566" y1="312" x2="634" y2="256" />
+        <line x1="566" y1="312" x2="634" y2="312" />
+        <line x1="566" y1="312" x2="634" y2="368" />
+        <line x1="566" y1="312" x2="634" y2="424" />
+        <line x1="566" y1="368" x2="634" y2="256" />
+        <line x1="566" y1="368" x2="634" y2="312" />
+        <line x1="566" y1="368" x2="634" y2="368" />
+        <line x1="566" y1="368" x2="634" y2="424" />
+        <line x1="566" y1="424" x2="634" y2="312" />
+        <line x1="566" y1="424" x2="634" y2="368" />
+        <line x1="566" y1="424" x2="634" y2="424" />
+
+        <line x1="634" y1="256" x2="692" y2="282" />
+        <line x1="634" y1="256" x2="692" y2="340" />
+        <line x1="634" y1="256" x2="692" y2="398" />
+        <line x1="634" y1="312" x2="692" y2="282" />
+        <line x1="634" y1="312" x2="692" y2="340" />
+        <line x1="634" y1="312" x2="692" y2="398" />
+        <line x1="634" y1="368" x2="692" y2="282" />
+        <line x1="634" y1="368" x2="692" y2="340" />
+        <line x1="634" y1="368" x2="692" y2="398" />
+        <line x1="634" y1="424" x2="692" y2="282" />
+        <line x1="634" y1="424" x2="692" y2="340" />
+        <line x1="634" y1="424" x2="692" y2="398" />
+      </g>
+
+      <!-- Staggered Pulsing Neural Nodes -->
+      <!-- Input Layer -->
+      <g fill="#081a36" stroke="#38bdf8" stroke-width="2" filter="url(#nodeGlow)">
+        <circle cx="508" cy="282" r="7.5">
+          <animate attributeName="r" values="6.5;8.8;6.5" dur="2.4s" begin="0s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="508" cy="340" r="7.5">
+          <animate attributeName="r" values="6.5;8.8;6.5" dur="2.4s" begin="0s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="508" cy="398" r="7.5">
+          <animate attributeName="r" values="6.5;8.8;6.5" dur="2.4s" begin="0s" repeatCount="indefinite" />
+        </circle>
+      </g>
+      <!-- Hidden Layer 1 -->
+      <g fill="#081a36" stroke="#38bdf8" stroke-width="2" filter="url(#nodeGlow)">
+        <circle cx="566" cy="256" r="7">
+          <animate attributeName="r" values="6;8.3;6" dur="2.4s" begin="0.6s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="566" cy="312" r="7">
+          <animate attributeName="r" values="6;8.3;6" dur="2.4s" begin="0.6s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="566" cy="368" r="7">
+          <animate attributeName="r" values="6;8.3;6" dur="2.4s" begin="0.6s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="566" cy="424" r="7">
+          <animate attributeName="r" values="6;8.3;6" dur="2.4s" begin="0.6s" repeatCount="indefinite" />
+        </circle>
+      </g>
+      <!-- Hidden Layer 2 -->
+      <g fill="#081a36" stroke="#38bdf8" stroke-width="2" filter="url(#nodeGlow)">
+        <circle cx="634" cy="256" r="7">
+          <animate attributeName="r" values="6;8.3;6" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="634" cy="312" r="7">
+          <animate attributeName="r" values="6;8.3;6" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="634" cy="368" r="7">
+          <animate attributeName="r" values="6;8.3;6" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="634" cy="424" r="7">
+          <animate attributeName="r" values="6;8.3;6" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
+        </circle>
+      </g>
+      <!-- Output Layer -->
+      <g fill="#081a36" stroke="#38bdf8" stroke-width="2" filter="url(#nodeGlow)">
+        <circle cx="692" cy="282" r="7.5">
+          <animate attributeName="r" values="6.5;8.8;6.5" dur="2.4s" begin="1.8s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="692" cy="340" r="7.5">
+          <animate attributeName="r" values="6.5;8.8;6.5" dur="2.4s" begin="1.8s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="692" cy="398" r="7.5">
+          <animate attributeName="r" values="6.5;8.8;6.5" dur="2.4s" begin="1.8s" repeatCount="indefinite" />
+        </circle>
+      </g>
+
+      <!-- Layer Labels -->
+      <g fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="middle" opacity="0.85">
+        <text x="508" y="510">INPUT</text>
+        <text x="600" y="510">HIDDEN LAYERS</text>
+        <text x="692" y="510">OUTPUT</text>
+      </g>
+    </g>
+
+    <!-- LEFT COLUMN CARDS -->
+    <g transform="translate(48, 138)">
+      <rect width="284" height="122" rx="10" fill="#09172e" fill-opacity="0.9" stroke="#1b436e" stroke-width="1.3" />
+      <text x="18" y="25" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">AI LAYER</text>
+      <text x="18" y="48" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="800">AI &amp; COMPUTER VISION</text>
+      <text x="18" y="72" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• PyTorch, TensorFlow, OpenCV</text>
+      <text x="18" y="91" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• MTCNN, FaceNet, Detection</text>
+      <text x="18" y="110" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Scikit-learn, Pandas, NumPy</text>
+    </g>
+
+    <g transform="translate(48, 280)">
+      <rect width="284" height="122" rx="10" fill="#09172e" fill-opacity="0.9" stroke="#1b436e" stroke-width="1.3" />
+      <text x="18" y="25" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">KNOWLEDGE LAYER</text>
+      <text x="18" y="48" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="800">GRAPH RAG &amp; LLM</text>
+      <text x="18" y="72" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Multimodal SOP Retrieval</text>
+      <text x="18" y="91" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Neo4j Graph &amp; Qdrant Vector</text>
+      <text x="18" y="110" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• BGE-M3, Hugging Face, LangChain</text>
+    </g>
+
+    <g transform="translate(48, 422)">
+      <rect width="284" height="122" rx="10" fill="#09172e" fill-opacity="0.9" stroke="#1b436e" stroke-width="1.3" />
+      <text x="18" y="25" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">SERVICE LAYER</text>
+      <text x="18" y="48" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="800">BACKEND &amp; DATABASES</text>
+      <text x="18" y="72" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Django, FastAPI, Node.js, Express</text>
+      <text x="18" y="91" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• PostgreSQL, MongoDB, MySQL</text>
+      <text x="18" y="110" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Redis Caching &amp; REST APIs</text>
+    </g>
+
+    <!-- RIGHT COLUMN CARDS -->
+    <g transform="translate(868, 138)">
+      <rect width="284" height="122" rx="10" fill="#09172e" fill-opacity="0.9" stroke="#1b436e" stroke-width="1.3" />
+      <text x="18" y="25" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">CLIENT LAYER</text>
+      <text x="18" y="48" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="800">FULLSTACK &amp; MOBILE</text>
+      <text x="18" y="72" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• React, Next.js, TypeScript</text>
+      <text x="18" y="91" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Tailwind CSS, HTML5, CSS3</text>
+      <text x="18" y="110" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Flutter, Dart, Firebase</text>
+    </g>
+
+    <g transform="translate(868, 280)">
+      <rect width="284" height="122" rx="10" fill="#09172e" fill-opacity="0.9" stroke="#1b436e" stroke-width="1.3" />
+      <text x="18" y="25" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">PROTOCOL LAYER</text>
+      <text x="18" y="48" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="800">WEB3 &amp; AI AGENTS</text>
+      <text x="18" y="72" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• x402 Pay-per-request APIs</text>
+      <text x="18" y="91" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• ERC-8004 On-chain Reputation</text>
+      <text x="18" y="110" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Solidity, Avalanche, Escrow</text>
+    </g>
+
+    <g transform="translate(868, 422)">
+      <rect width="284" height="122" rx="10" fill="#09172e" fill-opacity="0.9" stroke="#1b436e" stroke-width="1.3" />
+      <text x="18" y="25" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">INFRA LAYER</text>
+      <text x="18" y="48" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="800">LANGUAGES &amp; DEVOPS</text>
+      <text x="18" y="72" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Python, C++, Java, Kotlin, R</text>
+      <text x="18" y="91" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Docker, Linux, Git, GitHub</text>
+      <text x="18" y="110" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">• Vercel &amp; Cloud Deployment</text>
+    </g>
+
+    <!-- Bottom Animated Status Bar -->
+    <circle cx="56" cy="586" r="4.5" fill="#38bdf8" filter="url(#nodeGlow)">
+      <animate attributeName="r" values="3.5;5.2;3.5" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="70" y="590" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.4">
+      SYSTEM ONLINE
+    </text>
+
+    <rect x="470" y="582" width="260" height="8" rx="4" fill="#0b1f3a" />
+    <rect x="474" y="582" width="108" height="8" rx="4" fill="#38bdf8" filter="url(#nodeGlow)">
+      <animate attributeName="x" values="474;618;474" dur="3.4s" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite" />
+    </rect>
+
+    <text x="1148" y="590" text-anchor="end" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.6">
+      BUILD  /  SHIP  /  SCALE
+    </text>
+  </g>
+</svg>
